@@ -91,7 +91,7 @@ Built a fully interactive dashboard including:
 
 ## 📷 Dashboard Preview
 
-![Dashboard Preview](screenshots/dashboard_preview.png)
+![Dashboard Preview](screenshots/screenshotsdashboard_preview.png)
 
 ---
 
